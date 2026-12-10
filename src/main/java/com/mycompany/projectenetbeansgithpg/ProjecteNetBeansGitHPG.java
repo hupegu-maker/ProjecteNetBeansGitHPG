@@ -11,6 +11,6 @@ package com.mycompany.projectenetbeansgithpg;
 public class ProjecteNetBeansGitHPG {
 
     public static void main(String[] args) {
-        System.out.println("Cambio en nueva rama");
+        System.out.println("Cambio en nueva rama para conflicto");
     }
 }
