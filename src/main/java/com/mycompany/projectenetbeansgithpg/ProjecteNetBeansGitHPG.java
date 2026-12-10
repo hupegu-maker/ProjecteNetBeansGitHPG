@@ -11,6 +11,6 @@ package com.mycompany.projectenetbeansgithpg;
 public class ProjecteNetBeansGitHPG {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        System.out.println("Nuevos cambios en el documento");
     }
 }
